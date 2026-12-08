@@ -6,14 +6,14 @@
             "bin": [
                 "h3.exe"
             ],
-            "hash": "ef8407f5ab5068bb1d77cddfc56cc5cc1d052616c1449b7c7ace1fb593504d56"
+            "hash": "2a4f089f068f513deaf4ce1c8d2c9809a417ce18dda9427eed6bbf84d1828207"
         },
         "arm64": {
             "url": "https://dl.h3llo.cloud/cli/0.3.0/h3llo-cli_0.3.0_windows_arm64.zip",
             "bin": [
                 "h3.exe"
             ],
-            "hash": "7ac5cd896e3bf2a3afb9f635fa5c6b60a1cfa356fbc0cfdfd570caca08485562"
+            "hash": "c6c5a4cf399c7aa2f2242ca17ef9f6e09dd5ab8de71afcdf98517007993800db"
         }
     },
     "homepage": "https://h3llo.cloud",
